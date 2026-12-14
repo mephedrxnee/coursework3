@@ -1,0 +1,18 @@
+# Байт-код Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Прочее
+.env
+.DS_Store
+config.py
